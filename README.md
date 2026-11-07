@@ -33,9 +33,9 @@ School never clicked for me, until a computer showed up in class five with a que
 
 | Date | Article |
 | --- | --- |
+| Nov 08, 2026 | [AI Model Routing Handbook: Which Model to Use for Which Task, and How to Decide](https://www.rafeuddaraj.me/blog/ai-model-routing-handbook) |
 | Nov 05, 2026 | [Why AI Agents Double Charge: Crash-Safe Tool Execution Under the Hood](https://www.rafeuddaraj.me/blog/ai-agent-double-charge-crash-safe-tool-execution) |
 | Sep 08, 2026 | [Engineering Roadmap: Why 'Exactly Once' Delivery Is Mostly a Lie](https://www.rafeuddaraj.me/blog/exactly-once-delivery-myth-distributed-systems) |
-| Sep 06, 2026 | [How Cursor Pagination Actually Works Under the Hood](https://www.rafeuddaraj.me/blog/cursor-pagination-under-the-hood) |
 
 [All articles](https://www.rafeuddaraj.me/blog)&nbsp;&nbsp;&nbsp;[Articles in Bangla](https://www.rafeuddaraj.me/bn/blog)&nbsp;&nbsp;&nbsp;[RSS](https://www.rafeuddaraj.me/rss.xml)
 
