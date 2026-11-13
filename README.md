@@ -24,8 +24,8 @@ School never clicked for me, until a computer showed up in class five with a que
 | --- | --- |
 | [CST Club Management System](https://www.rafeuddaraj.me/projects/cst-club-management)<br><sub>Commercial</sub> | A real-time, role-based platform that runs every part of a student tech club: members, events, workshops, assessments and payments. |
 | [Student Clearance Management](https://www.rafeuddaraj.me/projects/student-clearance-management)<br><sub>Commercial</sub> | A centralized, role-based system that automates student clearance with real-time status tracking and department-wise control. |
+| [Multi Talent World](https://www.rafeuddaraj.me/projects/multi-talent-world)<br><sub>Live</sub> | The website and admin dashboard for a global talent magazine and events platform, with event tickets, Stripe payments and a CMS the team edits without code. |
 | [2TalkLink](https://www.rafeuddaraj.me/projects/2talklink)<br><sub>Live</sub> | A SaaS platform for creating e-cards, with full CMS capabilities, Stripe subscriptions and real-time data management. |
-| [Safe House](https://www.rafeuddaraj.me/projects/safe-house)<br><sub>Commercial</sub> | A real estate platform with dynamic property listings, interactive maps and Zustand-based state management. |
 
 [All projects](https://www.rafeuddaraj.me/projects)
 
