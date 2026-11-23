@@ -55,10 +55,10 @@ School never clicked for me, until a computer showed up in class five with a que
 
 | Area | Skills |
 | --- | --- |
-| AI engineering | AI Engineering, Prompt Engineering, Context Engineering, RAG, Embeddings, Vector Databases |
+| AI engineering | AI Engineering, AI SDK, Prompt Engineering, Context Engineering, RAG, Embeddings, Vector Databases |
 | Agents and automation | AI Agents, MCP Servers, n8n, Hermes Agent, OpenClaw |
 | Languages | TypeScript, JavaScript, Python, PHP, C++, C |
-| Backend | Node.js, NestJS, Express, Hono, Laravel, GraphQL |
+| Backend | Node.js, NestJS, Express, Hono, FastAPI, Laravel, GraphQL |
 | Frontend | React, Next.js, Astro, Tailwind CSS, Redux |
 | Data and backend platforms | PostgreSQL, MongoDB, Prisma, Redis, Supabase, Appwrite, Strapi |
 | Architecture | System Design, Software Architecture, Distributed Systems, API Design |
