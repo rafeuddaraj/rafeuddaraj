@@ -6,7 +6,7 @@ I'm a software engineer who creates simple and effective solutions for real-worl
 
 Based in Dhaka, Bangladesh. Research and Development Executive at [Learn With Sumit](https://learnwithsumit.com).
 
-**[Book a 30 minute call](https://calendly.com/rafeuddaraj2/30min)**&nbsp;&nbsp;&nbsp;[sayhi@rafeuddaraj.me](mailto:sayhi@rafeuddaraj.me)
+**[Book a 30 minute call](https://calendly.com/rafeuddaraj/30min)**&nbsp;&nbsp;&nbsp;[sayhi@rafeuddaraj.me](mailto:sayhi@rafeuddaraj.me)
 
 [Website](https://www.rafeuddaraj.me)&nbsp;&nbsp;&nbsp;[Blog](https://www.rafeuddaraj.me/blog)&nbsp;&nbsp;&nbsp;[YouTube](https://www.youtube.com/@rafeuddaraj)&nbsp;&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/mrafeuddaraj)&nbsp;&nbsp;&nbsp;[X](https://x.com/rafeuddaraj)
 
