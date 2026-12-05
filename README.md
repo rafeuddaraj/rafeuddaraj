@@ -33,9 +33,9 @@ School never clicked for me, until a computer showed up in class five with a que
 
 | Date | Article |
 | --- | --- |
+| Dec 05, 2026 | [What Really Happens When You Type a URL and Press Enter (2027 Edition)](https://www.rafeuddaraj.me/blog/what-happens-when-you-type-a-url) |
 | Dec 02, 2026 | [The Last Ticket Sold Twice: Database Race Conditions, Proven and Fixed](https://www.rafeuddaraj.me/blog/race-conditions-last-ticket-sold-twice) |
 | Nov 30, 2026 | [Time Zones Explained: The Developer's Guide to Getting Time Right](https://www.rafeuddaraj.me/blog/time-zones-explained-for-developers) |
-| Nov 28, 2026 | [Why TypeScript 7 Was Ported to Go: The Compiler Under the Hood](https://www.rafeuddaraj.me/blog/why-typescript-7-was-ported-to-go) |
 
 [All articles](https://www.rafeuddaraj.me/blog)&nbsp;&nbsp;&nbsp;[Articles in Bangla](https://www.rafeuddaraj.me/bn/blog)&nbsp;&nbsp;&nbsp;[RSS](https://www.rafeuddaraj.me/rss.xml)
 
