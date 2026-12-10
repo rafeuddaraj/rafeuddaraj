@@ -8,7 +8,7 @@ Based in Dhaka, Bangladesh. Research and Development Executive at [Learn With Su
 
 **[Book a 30 minute call](https://calendly.com/rafeuddaraj/30min)**&nbsp;&nbsp;&nbsp;[sayhi@rafeuddaraj.me](mailto:sayhi@rafeuddaraj.me)
 
-[Website](https://www.rafeuddaraj.me)&nbsp;&nbsp;&nbsp;[Blog](https://www.rafeuddaraj.me/blog)&nbsp;&nbsp;&nbsp;[YouTube](https://www.youtube.com/@rafeuddaraj)&nbsp;&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/mrafeuddaraj)&nbsp;&nbsp;&nbsp;[X](https://x.com/rafeuddaraj)
+[Website](https://www.rafeuddaraj.me)&nbsp;&nbsp;&nbsp;[Blog](https://www.rafeuddaraj.me/blog)&nbsp;&nbsp;&nbsp;[YouTube](https://www.youtube.com/@rafeuddaraj)&nbsp;&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/rafe-uddaraj)&nbsp;&nbsp;&nbsp;[X](https://x.com/rafeuddaraj)
 
 ### Get to know me
 
